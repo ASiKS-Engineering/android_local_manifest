@@ -86,6 +86,9 @@
   <!-- Rear view camera -->
   <project path="packages/apps/OpenRearViewCamera" name="ASiKS-Engineering/aosp_rear_view_camera" remote="github" revision="android-17.0" />
 
+  <!-- Sound settings: equalizer, tone, balance, volumes -->
+  <project path="packages/apps/CarSoundSettings" name="ASiKS-Engineering/aosp-car-sound-settings" remote="github" revision="android-17.0" />
+
   <!-- frameworks base -->
   <remove-project name="platform/frameworks/base" />
   <project path="frameworks/base" name="ASiKS-Engineering/aosp-frameworks-base" remote="github" revision="android-17.0" />
