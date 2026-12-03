@@ -61,6 +61,10 @@
   <remove-project name="platform/packages/apps/Settings" path="packages/apps/Settings" />
   <project path="packages/apps/Settings" name="ASiKS-Engineering/aosp-settings" remote="github" revision="android-17.0" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
 
+  <!-- Bluetooth: HFP hands-free (HF) audio over HCI -->
+  <remove-project name="platform/packages/modules/Bluetooth" />
+  <project path="packages/modules/Bluetooth" name="ASiKS-Engineering/aosp-packages-modules-bluetooth" remote="github" revision="android-17.0" groups="pdk" />
+
   <!-- car settings -->
   <remove-project name="platform/packages/apps/Car/Settings" />
   <project path="packages/apps/Car/Settings" name="ASiKS-Engineering/aosp-car-settings" remote="github" revision="android-17.0" />
