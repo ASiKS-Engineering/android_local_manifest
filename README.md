@@ -15,13 +15,23 @@ sudo apt-get install dosfstools e2fsprogs fdisk kpartx mtools rsync bmap-tools
 3. Initialize repo (shallow clone) and clone this repository as the local manifests:
 
 ```
-repo init -u https://android.googlesource.com/platform/manifest -b android-17.0.0_r1 --depth=1
-git clone -b android-17.0 https://github.com/ASiKS-Engineering/android_local_manifest.git .repo/local_manifests
+repo init -u https://android.googlesource.com/platform/manifest -b android-17.0.0_r2 --depth=1
+git clone -b android-17.0_r2 https://github.com/ASiKS-Engineering/android_local_manifest.git .repo/local_manifests
 ```
 
 repo reads every `*.xml` in `.repo/local_manifests`, i.e. `manifest_brcm_rpi.xml` and `remove_projects.xml`
 (removes projects the Raspberry Pi build does not need). Keep it a git clone instead of copying single files,
 otherwise later manifest changes (e.g. a project moving to an ASiKS-Engineering fork) never reach the tree.
+
+Switching an existing android-17.0.0_r1 tree to r2:
+
+```
+repo init -b android-17.0.0_r2 --depth=1
+git -C .repo/local_manifests fetch origin && git -C .repo/local_manifests checkout android-17.0_r2
+repo sync -c --force-sync
+```
+
+The release configuration of r2 is `cp4a` (build ID CP4A); `cp2a` still exists but carries the r1 flags.
 
 4. Sync source code (always update the local manifests first):
 
@@ -43,7 +53,7 @@ with `repo sync -c --force-sync <path>`; it must not contain local work.
 6. Select the device (`rpi5`) and build target (`car` for Android Automotive):
 
 ```
-lunch aosp_rpi5_car-cp2a-userdebug
+lunch aosp_rpi5_car-cp4a-userdebug
 ```
 
 7. Compile:

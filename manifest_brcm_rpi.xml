@@ -59,27 +59,27 @@
 
   <!-- Shared Developer options for Raspberry Pi Phone/Tablet and Automotive -->
   <remove-project name="platform/packages/apps/Settings" path="packages/apps/Settings" />
-  <project path="packages/apps/Settings" name="ASiKS-Engineering/aosp-settings" remote="github" revision="android-17.0" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
+  <project path="packages/apps/Settings" name="ASiKS-Engineering/aosp-settings" remote="github" revision="android-17.0_r2" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
 
   <!-- Bluetooth: HFP hands-free (HF) audio over HCI -->
   <remove-project name="platform/packages/modules/Bluetooth" />
-  <project path="packages/modules/Bluetooth" name="ASiKS-Engineering/aosp-packages-modules-bluetooth" remote="github" revision="android-17.0" groups="pdk" />
+  <project path="packages/modules/Bluetooth" name="ASiKS-Engineering/aosp-packages-modules-bluetooth" remote="github" revision="android-17.0_r2" groups="pdk" />
 
   <!-- car settings -->
   <remove-project name="platform/packages/apps/Car/Settings" />
-  <project path="packages/apps/Car/Settings" name="ASiKS-Engineering/aosp-car-settings" remote="github" revision="android-17.0" />
+  <project path="packages/apps/Car/Settings" name="ASiKS-Engineering/aosp-car-settings" remote="github" revision="android-17.0_r2" />
 
   <!-- car launcher -->
   <remove-project name="platform/packages/apps/Car/Launcher" />
-  <project path="packages/apps/Car/Launcher" name="ASiKS-Engineering/aosp-car-launcher" remote="github" revision="android-17.0" />
+  <project path="packages/apps/Car/Launcher" name="ASiKS-Engineering/aosp-car-launcher" remote="github" revision="android-17.0_r2" />
 
   <!-- hardware interfaces -->
   <remove-project name="platform/hardware/interfaces" />
-  <project path="hardware/interfaces" name="ASiKS-Engineering/aosp-hardware-interfaces" remote="github" revision="android-17.0" />
+  <project path="hardware/interfaces" name="ASiKS-Engineering/aosp-hardware-interfaces" remote="github" revision="android-17.0_r2" />
 
   <!-- car system ui -->
   <remove-project name="platform/packages/apps/Car/SystemUI" />
-  <project path="packages/apps/Car/SystemUI" name="ASiKS-Engineering/aosp-car-systemUI" remote="github" revision="android-17.0" />
+  <project path="packages/apps/Car/SystemUI" name="ASiKS-Engineering/aosp-car-systemUI" remote="github" revision="android-17.0_r2" />
 
   <!-- camper navigator -->
   <project path="packages/apps/CamperNavigator" name="ASiKS-Engineering/aosp-camper-navigator" remote="github" revision="android-17.0" />
@@ -95,11 +95,11 @@
 
   <!-- frameworks base -->
   <remove-project name="platform/frameworks/base" />
-  <project path="frameworks/base" name="ASiKS-Engineering/aosp-frameworks-base" remote="github" revision="android-17.0" />
+  <project path="frameworks/base" name="ASiKS-Engineering/aosp-frameworks-base" remote="github" revision="android-17.0_r2" />
   
   <!-- system sepolicy -->
   <remove-project name="platform/system/sepolicy" />
-  <project path="system/sepolicy" name="ASiKS-Engineering/aosp-system-sepolicy" remote="github" revision="android-17.0" />
+  <project path="system/sepolicy" name="ASiKS-Engineering/aosp-system-sepolicy" remote="github" revision="android-17.0_r2" />
 
   
 </manifest>
