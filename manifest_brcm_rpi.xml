@@ -93,6 +93,9 @@
   <!-- Sound settings: equalizer, tone, balance, volumes -->
   <project path="packages/apps/CarSoundSettings" name="ASiKS-Engineering/aosp-car-sound-settings" remote="github" revision="android-17.0" />
 
+  <!-- TTS engine (navigation voice guidance) -->
+  <project path="packages/apps/AsiksTts" name="ASiKS-Engineering/aosp-tts-engine" remote="github" revision="main" />
+
   <!-- frameworks base -->
   <remove-project name="platform/frameworks/base" />
   <project path="frameworks/base" name="ASiKS-Engineering/aosp-frameworks-base" remote="github" revision="android-17.0" />
